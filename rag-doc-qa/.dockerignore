@@ -1,0 +1,11 @@
+.venv/
+chroma_db/
+data/
+__pycache__/
+*.pyc
+.env
+.env.example
+.git/
+.gitignore
+terminals/
+*.md

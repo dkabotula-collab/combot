@@ -1,0 +1,20 @@
+langchain>=0.3
+langchain-community>=0.3
+fastembed>=0.3
+langchain-chroma>=0.1
+langchain-text-splitters>=0.3
+chromadb>=0.5
+fastapi>=0.111
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+gradio>=6.0
+pymupdf>=1.24  # PDF page rendering + embedded image extraction (app/ingestion/extract.py)
+imagehash>=4.3  # perceptual hashing for recurring-logo dedup (app/ingestion/extract.py)
+langchain-google-genai>=2.0  # Gemini chat backend (app/llm_backend.py) + vision calls (app/ingestion/vision_client.py)
+python-pptx>=0.6.23
+python-dotenv>=1.0
+tzdata  # IANA timezone data so zoneinfo can resolve America/Chicago in the slim container
+httpx>=0.27
+sse-starlette>=2.1
+ddgs>=1.0
+rank-bm25>=0.2.2  # keyword scoring for BM25Retriever (hybrid text retrieval)

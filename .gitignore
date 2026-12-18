@@ -1,0 +1,28 @@
+chroma_db/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+.gcloud_config/
+pasword.txt
+
+# Secrets / credentials
+password.txt
+pasword.txt
+*.pem
+*.key
+service-account*.json
+.gcloud_config/
+
+# Runtime data: student chats, accounts DB, uploaded lectures, extracted slide images
+rag-doc-qa/data/
+rag-doc-qa/classification_log.jsonl
+*.db
+*.sqlite
+
+# Unrelated / generated material
+.bradley-work/
+output/
+.DS_Store
